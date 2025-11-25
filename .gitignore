@@ -1,0 +1,67 @@
+# Unity .gitignore for Windows (generated 2025-11-25)
+# Keep `Assets/`, `ProjectSettings/`, and `Packages/` tracked (include .meta files)
+
+# === Unity generated folders ===
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+sysinfo.txt
+
+# Auto-generated project & IDE files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# === OS generated files ===
+.DS_Store
+Thumbs.db
+
+# === IDEs / Editors ===
+.vs/
+.vscode/
+.idea/
+
+# === Android / Gradle ===
+.gradle/
+gradle-wrapper.jar
+
+# === Packages & archives ===
+*.apk
+*.aab
+*.unitypackage
+
+# === Logs / temporary files ===
+*.log
+*.log.*
+*.tmp
+*.lock
+
+# === Optional: large binary files (use Git LFS instead of storing in repo) ===
+# To track with Git LFS: `git lfs track "*.psd"` and commit the .gitattributes file
+# *.psd
+# *.png
+# *.jpg
+# *.tga
+# *.wav
+# *.mp3
+
+# Keep these folders/files in the repo:
+# - `Assets/` (include `.meta` files)
+# - `ProjectSettings/`
+# - `Packages/` and `Packages/manifest.json`
